@@ -89,24 +89,24 @@
 
     .ceremony-card-layer {
       position: relative;
-      z-index: 20; /* Ceremony card ကို အပေါ်ဆုံးမှာ ထားမယ် */
+      z-index: 20; 
     }
 
     .flip-floral {
       position: absolute;
-      left: 12px;        /* ဘယ်ဘက်ခြမ်းနားမှာ ထားဖို့ */
-      bottom: -155px;    /* Card အောက်ခြေကနေ အောက်ကို တွယ်ဆင်းစေဖို့ */
-      width: 185px;      /* ပုံအရွယ်အစားကို လိုသလို ညှိပါ */
+      left: 12px;    
+      bottom: -155px;   
+      width: 185px;    
       height: auto;
-      z-index: 1;        /* စာသားနောက်ကွယ်မှာ ရှိနေစေဖို့ */
-      opacity: 0.5;      /* Opacity 50% */
+      z-index: 1;        
+      opacity: 0.5;      
       transform: scaleX(-1); /* Vertical flip */
       pointer-events: none;
     }
 
     .love-note-section {
       position: relative;
-      z-index: 10;       /* Floral (z-index: 1) အပေါ်မှာ စာသား ရှင်းနေစေဖို့ */
+      z-index: 10;       /* Floral (z-index: 1) */
       width: fit-content;
       max-width: 90%;
       margin: 66px auto 10px;
@@ -137,7 +137,7 @@
 <body class="min-h-screen flex justify-center">
 
   <!-- =========================================================
-       ၁။ စစချင်း ဖွင့်ရတဲ့ INTRO CARD / OPEN BUTTON
+       ၁။ INTRO CARD / OPEN BUTTON
        ========================================================= -->
   <div id="introOverlay" class="fixed inset-0 z-50 flex items-center justify-center bg-[#dfe4d8]/90 backdrop-blur-sm p-4 transition-opacity duration-500">
     <div class="relative w-full max-w-[360px] rounded-2xl bg-[#FAF8F3] px-7 py-10 text-center shadow-2xl border border-olive/20 overflow-hidden">
@@ -271,7 +271,6 @@
         </div>
       </section>
 
-      <!-- Card အောက်ခြေနောက်ကွယ်ကနေ တွယ်ဆင်းလာမယ့် Flip Floral (Opacity 50%) -->
       <img src="topfloral.png" alt="" class="flip-floral" />
     </div>
 
@@ -290,7 +289,7 @@
     </section>
 
     <!-- =========================================================
-         ၄။ PHOTO GALLERY (ဘေးနောက်ပုံသေး + အောက်မှာ DOTS INDICATOR)
+         ၄။ PHOTO GALLERY (DOTS INDICATOR)
          ========================================================= -->
     <section class="py-12 px-3 text-center overflow-hidden">
       <h3 class="text-xs font-medium tracking-[0.25em] uppercase text-muted">Photo Gallery</h3>
@@ -326,7 +325,7 @@
           
         </div>
 
-        <!-- Dots Indicator (နံပါတ်အစား အစက်လေးများ) -->
+        <!-- Dots Indicator -->
         <div id="galleryDots" class="mt-5 flex items-center justify-center gap-2"></div>
       </div>
     </section>
@@ -475,7 +474,7 @@
     </section>
 
     <!-- =========================================================
-         ၉။ မိတ်ဆွေများ၏ ဆုတောင်းစကား (၃) ခု
+         ၉။ မိတ်ဆွေများ၏ ဆုတောင်းစကား
          ========================================================= -->
     <section class="pt-10 pb-4 px-5">
       <h3 class="text-center text-xs font-medium tracking-[0.22em] uppercase text-muted mb-5">
@@ -519,8 +518,8 @@
             <span class="text-[11px] text-muted">10/12/2026, 10:51 PM</span>
           </div>
           <p class="mt-2 text-xs leading-relaxed text-ink">
-            • Cheers to the newlyweds! Let the adventure begin.</br>
-            • Congratulations on finding your forever person.</br>
+            • Cheers to the newlyweds! Let the adventure begin.<br />
+            • Congratulations on finding your forever person.<br />
             Happy wedding day! So excited for you both.
           </p>
         </div>
@@ -575,7 +574,7 @@
     </section>
 
     <!-- =========================================================
-         ၁၀။ GIFT BOX (နှိပ်လိုက်ရင် QR ပေါ်လာမည့် MODAL)
+         ၁၀။ GIFT BOX (QR MODAL)
          ========================================================= -->
     <section class="py-12 px-5 text-center">
       <h3 class="text-xs font-medium tracking-[0.25em] uppercase text-muted">Gift Box</h3>
@@ -690,14 +689,14 @@
     });
 
     // 2. Side Preview Gallery + Dots Indicator
-    // 2. Dynamic Side Preview Gallery + Dots Indicator (ပုံဘယ်နှပုံထည့်ထည့် အလိုအလျောက် အလုပ်လုပ်သည်)
+    // 2. Dynamic Side Preview Gallery + Dots Indicator 
     const photos = [
       'image01.jpg',
       'image02.jpg',
       'image04.jpg',
       'image06.jpg',
       'image07.jpg',
-      'image08.jpg', // နောက်ပိုင်း ပုံထပ်ထည့်ချင်ရင် ဒီလို comma ခံပြီး ထပ်ထည့်ရုံပါပဲ
+      'image08.jpg', 
     ];
     let photoIdx = 0;
     const galleryImg = document.getElementById('galleryImg');
@@ -779,9 +778,9 @@
 
     renderPhoto();
 
-            // 3. Countdown to January 1, 2027 08:00 AM
-    const targetDate = new Date('2027-01-01T08:00:00').getTime();
-    const endedDate = new Date('2027-01-01T10:30:00').getTime(); // လိုအပ်ရင် ပွဲပြီးချိန်ကို ညှိနိုင်သည်
+            // 3. Countdown to January 1, 2027 09:00 AM (Ended at 11:00 AM)
+    const targetDate = new Date('2027-01-01T09:00:00').getTime();
+    const endedDate = new Date('2027-01-01T11:00:00').getTime();
     const countdownText = document.getElementById('countdownText');
 
     function formatStartedAgo(ms) {
